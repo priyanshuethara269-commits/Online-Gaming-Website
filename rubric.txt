@@ -1,0 +1,200 @@
+rubric:
+  - id: zip_file_name
+    description: "The delivery includes one ZIP file named exactly PixelRush_OnlineGamingWebsite_v1.zip."
+    score:
+    note:
+
+  - id: root_folder_name
+    description: "The ZIP contains one root folder named exactly PixelRush_OnlineGamingWebsite."
+    score:
+    note:
+
+  - id: required_root_folders
+    description: "The root folder contains 01_SourceCode; 02_Documentation; 03_Preview."
+    score:
+    note:
+
+  - id: required_source_files
+    description: "01_SourceCode contains package.json; index.html; vite.config.js; src/main.jsx; src/App.jsx; src/styles.css."
+    score:
+    note:
+
+  - id: required_data_files
+    description: "01_SourceCode/src/data contains games.json; leaderboard.json; news.json."
+    score:
+    note:
+
+  - id: readme_sections
+    description: "README.md includes these sections in this order: Project name; Setup steps; Run command; Build command; Data source notes; Feature list; Responsive notes; Scope limitations."
+    score:
+    note:
+
+  - id: desktop_screenshot
+    description: "PixelRush_DesktopHome_v1.png shows the home view at 1366 px width with hero section plus one game card."
+    score:
+    note:
+
+  - id: mobile_screenshot
+    description: "PixelRush_MobileHome_v1.png shows the home view at 390 px width with hero section plus one game card."
+    score:
+    note:
+
+  - id: react_vite_stack
+    description: "The website is built as a React 18 project using Vite."
+    score:
+    note:
+
+  - id: plain_css_style
+    description: "The website uses plain CSS for styling."
+    score:
+    note:
+
+  - id: local_run_command
+    description: "The website runs with npm install followed by npm run dev."
+    score:
+    note:
+
+  - id: no_paid_templates
+    description: "The website uses no paid templates."
+    score:
+    note:
+
+  - id: no_backend_service
+    description: "The website uses no backend service."
+    score:
+    note:
+
+  - id: no_database_connection
+    description: "The website uses no database connection."
+    score:
+    note:
+
+  - id: no_external_game_embeds
+    description: "The website uses no external game embeds."
+    score:
+    note:
+
+  - id: no_account_registration
+    description: "The website contains no account registration."
+    score:
+    note:
+
+  - id: no_payment_flow
+    description: "The website contains no payment flow."
+    score:
+    note:
+
+  - id: supplied_json_usage
+    description: "The website uses the supplied JSON files as the source data."
+    score:
+    note:
+
+  - id: home_view_content
+    description: "The Home view shows hero headline; hero subheading; primary call to action; featured game cards; footer."
+    score:
+    note:
+
+  - id: games_view_count
+    description: "The Games view displays 12 game cards from games.json."
+    score:
+    note:
+
+  - id: leaderboard_rows
+    description: "The Leaderboard view displays 10 rows from leaderboard.json."
+    score:
+    note:
+
+  - id: news_cards
+    description: "The Community view displays 3 news cards from news.json."
+    score:
+    note:
+
+  - id: contact_section_content
+    description: "The Contact section shows a fictional email address plus a contact message."
+    score:
+    note:
+
+  - id: nav_items
+    description: "The navigation shows Home; Games; Leaderboard; Community; Contact."
+    score:
+    note:
+
+  - id: game_card_fields
+    description: "Each game card shows title; genre; player count; rating; difficulty; status; short description."
+    score:
+    note:
+
+  - id: search_filter
+    description: "The Games view has a search input that filters cards by title."
+    score:
+    note:
+
+  - id: genre_filters
+    description: "The Games view has genre filter buttons for Action; Puzzle; Racing; Strategy."
+    score:
+    note:
+
+  - id: details_button
+    description: "Each game card includes a Details button."
+    score:
+    note:
+
+  - id: details_modal_fields
+    description: "The Details modal shows selected game title; genre; player count; rating; difficulty; status; description."
+    score:
+    note:
+
+  - id: modal_close_visible
+    description: "The modal includes a visible close button."
+    score:
+    note:
+
+  - id: palette_usage
+    description: "The website uses colours from pixelrush_colour_palette.png within 5 percent RGB variance."
+    score:
+    note:
+
+  - id: arcade_visual_style
+    description: "The visual style uses dark panels; bright accent buttons; rounded cards; arcade inspired spacing."
+    score:
+    note:
+
+  - id: casino_visual_ban
+    description: "The website contains no casino imagery."
+    score:
+    note:
+
+  - id: slot_visual_ban
+    description: "The website contains no slot machine imagery."
+    score:
+    note:
+
+  - id: poker_visual_ban
+    description: "The website contains no poker chip imagery."
+    score:
+    note:
+
+  - id: betting_visual_ban
+    description: "The website contains no real money betting imagery."
+    score:
+    note:
+
+  - id: visual_alt_text
+    description: "Every non decorative visual element has image alt text."
+    score:
+    note:
+
+  - id: responsive_layout
+    description: "The layout meets all 1366 px rules plus all 390 px rules listed in Section 8."
+    score:
+    note:
+
+  - id: accessibility_rules
+    description: "The website meets all focus state rules plus label rules plus keyboard rules plus contrast rules plus autoplay rules listed in Section 9."
+    score:
+    note:
+
+  - id: extra_files_limit
+    description: "The delivery includes no extra files outside the requested package files."
+    score:
+    note:

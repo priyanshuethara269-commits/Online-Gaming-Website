@@ -1,0 +1,1 @@
+PixelRush Arena needs a responsive online gaming website for a fictional browser based game portal. The project focuses on building a React 18 with Vite front end website that displays arcade style game listings, a leaderboard, community news, and a contact section using the supplied reference data and visual assets.
